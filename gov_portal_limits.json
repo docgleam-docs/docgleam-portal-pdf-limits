@@ -1,0 +1,52 @@
+{
+  "updated": "2026-12",
+  "portals": [
+    {
+      "portal": "USCIS Online Filing",
+      "max_mb_per_file": 12,
+      "formats": [
+        "PDF",
+        "JPG",
+        "PNG"
+      ]
+    },
+    {
+      "portal": "IRS / State e-File Attachments",
+      "max_mb_per_file": 5,
+      "formats": [
+        "PDF"
+      ]
+    },
+    {
+      "portal": "Canada IRCC Portal",
+      "max_mb_per_file": 4,
+      "formats": [
+        "PDF",
+        "JPG"
+      ]
+    },
+    {
+      "portal": "UK GOV.UK Visa Upload",
+      "max_mb_per_file": 6,
+      "formats": [
+        "PDF",
+        "JPG"
+      ]
+    },
+    {
+      "portal": "USAJOBS Resume/Docs",
+      "max_mb_per_file": 5,
+      "formats": [
+        "PDF",
+        "DOCX"
+      ]
+    },
+    {
+      "portal": "USPTO Patent Center",
+      "max_mb_per_file": 25,
+      "formats": [
+        "PDF"
+      ]
+    }
+  ]
+}
